@@ -8,6 +8,6 @@ setup(name='netdisco',
       author_email='Paulus@PaulusSchoutsen.nl',
       license='Apache License 2.0',
       install_requires=['netifaces>=0.10.0', 'requests>=2.0',
-                        'zeroconf==0.17.6'],
+                        'zeroconf==0.149.7'],
       packages=find_packages(),
       zip_safe=False)
